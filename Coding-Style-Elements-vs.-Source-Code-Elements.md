@@ -3,7 +3,7 @@ Here is the mapping between coding style elements and source code elements we ha
 |             | Class | Pkg decl. | Import stmts. | Constants | Variables | Methods or Functions | Control stmts. | 
 | ----------- | ----- | --------- | ------------- | --------- | --------- | --------------- | -------------- |
 | Blank lines | x     |           |               |           |           | x               |                |
-| Curly brackets| x   |           |               |           |           |                 | x              |
+| Curly brackets| x   |           |               |           |           | x               | x              |
 | Indentation | x     |           |               | x         | x         | x               | x              |
 | Tabs vs. space | x  |           |               | x         | x         | x               |                |
 | Line length | x     | x         | x             |           |           |                 |                |
