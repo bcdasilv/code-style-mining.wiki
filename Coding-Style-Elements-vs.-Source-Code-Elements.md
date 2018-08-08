@@ -4,7 +4,7 @@ Here is the mapping between coding style elements and source code elements we ha
 | ----------- | ----- | --------- | ------------- | --------- | --------- | --------------- | -------------- |
 | Blank lines | x     |           |               |           |           | x               |                |
 | Curly brackets| x   |           |               |           |           |                 | x              |
-| Indentation | x                 |               |           |           | x               | x              |
+| Indentation | x                 |               | x         |           | x               | x              |
 | Tabs vs. space | x  |           |               | x         | x         | x               |                |
 | Line length | x     | x         | x             |           |           |                 |                |
 | Import      |       |           | x             |           |           |                 |                |
