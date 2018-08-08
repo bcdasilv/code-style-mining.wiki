@@ -2,11 +2,11 @@ Here is the mapping between coding style elements and source code elements we ha
 
 |             | Class | Pkg decl. | Import stmts. | Constants | Variables | Methods/Functions | Control stmts. | 
 | ----------- | ----- | --------- | ------------- | --------- | --------- | ----------------- | -------------- |
-| Blank lines |       | X          |               |
-| Curly brackets| X     |            |               |
-| Indentation |               | X             |               |
-| Tabs vs. space | X             |               |               |
-| Line length | X             |               |               |
-| Import      |               |               | X             |
-| Naming |               |               | X             |
-| File enconding|               |               |               |
+| Blank lines | x     |           |               |           |           | x                 |                |
+| Curly brackets| x   |           |               |           |           |                   | x              |
+| Indentation | x                 |               |           |           | x                 | x              |
+| Tabs vs. space | x  |           |               | x         | x         | x                 |                |
+| Line length | x     | x         | x             |           |           |                   |                |
+| Import      |       |           | x             |           |           |                   |                |
+| Naming      | x     | x         | x             | x         | x         | x                 |                |
+| File enconding| x   |           |               |           |           |                   |                |
