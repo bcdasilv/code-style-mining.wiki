@@ -1,6 +1,6 @@
 Here is the mapping between coding style elements and source code elements we have planned to cover. Initially, we intend to keep a single table for Java and Python (the PLs we're working on). Perhaps, as the project evolves, we will need to create a specific mapping for each language. Let's try to keep it updated to represent what actually we have covered. Later we can also mark the future elements we may cover during future iterations of this project.
 
-|             | Class | Pkg decl. | Import stmts. | Constants | Variables | Methods/Functions | Control stmts. | 
+|             | Class | Pkg decl. | Import stmts. | Constants | Variables | Methods or Functions | Control stmts. | 
 | ----------- | ----- | --------- | ------------- | --------- | --------- | --------------- | -------------- |
 | Blank lines | x     |           |               |           |           | x               |                |
 | Curly brackets| x   |           |               |           |           |                 | x              |
