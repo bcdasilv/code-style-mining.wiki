@@ -46,15 +46,33 @@ Python (PEP 8) style guide recommends: ??
 3. ### Curly Brackets:
 
 #### Class:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
 #### Method:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
 #### Control Statement:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
 4. ### Line Length
 
 #### Package declaration:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
 #### Import declaration:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
 #### Class:
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
