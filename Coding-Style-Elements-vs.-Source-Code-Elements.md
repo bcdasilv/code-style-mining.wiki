@@ -4,9 +4,41 @@ Here is the mapping between coding style elements and source code elements we ha
 | ----------- | ----- | --------- | ------------- | --------- | --------- | --------------- | -------------- |
 | Blank lines | x     |           |               |           |           | x               |                |
 | Curly brackets| x   |           |               |           |           | x               | x              |
-| Indentation | x     |           |               | x         | x         | x               | x              |
+| Indentation | x     |           |               |           |           | x               | x              |
 | Tabs vs. space | x  |           |               | x         | x         | x               | x              |
 | Line length | x     | x         | x             |           |           |                 |                |
 | Import      |       |           | x             |           |           |                 |                |
 | Naming      | x     | x         | x             | x         | x         | x               |                |
 | File enconding| x   |           |               |           |           |                 |                |
+
+
+### Elements of Style:
+
+#### Indentation:
+
+##### Class:
+Metric: Number of spaces (numeric scale: integer) for indentation following a class declaration.
+Google Java style guide recommends: +2 spaces (2 spaces per level)
+Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
+
+##### Methods/Function:
+Metric: Number of spaces (numeric scale: integer) for indentation following a method/function declaration.
+Google Java style guide recommends: +2 spaces (2 spaces per level)
+Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
+
+##### Control Statement:
+Metric: Number of spaces (numeric scale: integer) for indentation following a control statement.
+Google Java style guide recommends: +2 spaces (2 spaces per level)
+Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
+
+#### Blank lines:
+
+##### Class:
+Metric: ??
+Google Java style guide recommends: ??
+Python (PEP 8) style guide recommends: ??
+
+##### Methods/Function:
+Metric: ??
+Google Java style guide recommends: ??
+Python (PEP 8) style guide recommends: ??
