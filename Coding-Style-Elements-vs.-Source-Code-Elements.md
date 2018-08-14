@@ -12,41 +12,49 @@ Here is the mapping between coding style elements and source code elements we ha
 | File enconding| x   |           |               |           |           |                 |                |
 
 
-### Elements of Style:
+## Elements of Style:
 
-#### Indentation:
+1. ### Indentation:
 
-##### Class:
+#### Class:
 Metric: Number of spaces (numeric scale: integer) for indentation following a class declaration.
 Google Java style guide recommends: +2 spaces (2 spaces per level)
 Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
 
-##### Method/Function:
+#### Method/Function:
 Metric: Number of spaces (numeric scale: integer) for indentation following a method/function declaration.
 Google Java style guide recommends: +2 spaces (2 spaces per level)
 Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
 
-##### Control Statement:
+#### Control Statement:
 Metric: Number of spaces (numeric scale: integer) for indentation following a control statement.
 Google Java style guide recommends: +2 spaces (2 spaces per level)
 Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
 
-#### Blank lines:
+2. ### Blank lines:
 
-##### Class:
+#### Class:
 Metric: ??.  
 Google Java style guide recommends: ??  
 Python (PEP 8) style guide recommends: ??  
 
-##### Method/Function:
+#### Method/Function:
 Metric: ??  
 Google Java style guide recommends: ??  
 Python (PEP 8) style guide recommends: ??  
 
-#### Curly Brackets:
+3. ### Curly Brackets:
 
-##### Class:
+#### Class:
 
-##### Method:
+#### Method:
 
-##### Control Statement:
+#### Control Statement:
+
+4. ### Line Length
+
+#### Package declaration:
+
+#### Import declaration:
+
+#### Class:
