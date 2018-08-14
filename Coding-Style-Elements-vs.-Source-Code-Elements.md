@@ -21,7 +21,7 @@ Metric: Number of spaces (numeric scale: integer) for indentation following a cl
 Google Java style guide recommends: +2 spaces (2 spaces per level)
 Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
 
-##### Methods/Function:
+##### Method/Function:
 Metric: Number of spaces (numeric scale: integer) for indentation following a method/function declaration.
 Google Java style guide recommends: +2 spaces (2 spaces per level)
 Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
@@ -34,11 +34,19 @@ Python (PEP 8) style guide recommends: +4 spaces (4 spaces per level)
 #### Blank lines:
 
 ##### Class:
-Metric: ??
-Google Java style guide recommends: ??
-Python (PEP 8) style guide recommends: ??
+Metric: ??.  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
 
-##### Methods/Function:
-Metric: ??
-Google Java style guide recommends: ??
-Python (PEP 8) style guide recommends: ??
+##### Method/Function:
+Metric: ??  
+Google Java style guide recommends: ??  
+Python (PEP 8) style guide recommends: ??  
+
+#### Curly Brackets:
+
+##### Class:
+
+##### Method:
+
+##### Control Statement:
