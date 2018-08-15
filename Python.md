@@ -1,3 +1,5 @@
+This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python. Below the table are in-depth explanations about the methods of analysis and the official style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
+
 |                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods--functions) | | [x](#import-statements)|
