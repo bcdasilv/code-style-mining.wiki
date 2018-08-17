@@ -1,4 +1,6 @@
-This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python. Below the table are in-depth explanations about the methods of analysis and the official style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
+This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP8 style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
+
+A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is only compared to the PEP8 style guide, but compliance to the Google Python style guide will be analyzed in the near future.
 
 |                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
@@ -76,7 +78,7 @@ xxx sample text xxx
 Imports
 -------
 ### Import Statements
-xxx sample text xxx
+To be considered compliant with PEP8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
 
 File Encoding
 -------------
