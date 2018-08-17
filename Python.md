@@ -6,8 +6,8 @@ A general note: This analysis does not endeavor to cover every dark corner of Py
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods--functions) | | [x](#import-statements)|
 | Indentation     | [x](#classes-1) | | | [x](#methods--functions-1) | [x](#control-statements) | |
-| Tabs vs. spaces | [x](#classes-constants-variables-methods--functions-and-control-statements) | [x](#classes-constants-variables-methods--functions-and-control-statements) | [x](#classes-constants-variables-methods--functions-and-control-statements) | [x](#classes-constants-variables-methods--functions-and-control-statements) | [x](#classes-constants-variables-methods--functions-and-control-statements) | |
-| Line length     | [x](#classes-3) | | | | | [x](#import-statements-1) | |
+| Tabs vs. spaces | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | |
+| Line length     | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | |
 | Blank lines     | [x](#classes-4) | | | [x](#methods--functions-3) | | |
 | Imports         | | | | | | [x](#import-statements-2) | |
 | File encoding   | | | | | | | [x](#files) |
