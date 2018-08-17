@@ -44,20 +44,8 @@ xxx sample text xxx
 
 Tabs vs. Spaces
 ---------------
-### Classes
-xxx sample text xxx
-
-### Constants
-xxx sample text xxx
-
-### Variables
-xxx sample text xxx
-
-### Methods & Functions
-xxx sample text xxx
-
-### Control Statements
-xxx sample text xxx
+### Classes, Constants, Variables, Methods & Functions, and Control Statements
+According to PEP8, "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
 
 Line Length
 -----------
