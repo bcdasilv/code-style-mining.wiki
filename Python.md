@@ -1,6 +1,6 @@
-This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP8 style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
+This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
 
-A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is only compared to the PEP8 style guide, but compliance to the Google Python style guide will be analyzed in the near future.
+A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is only compared to the PEP 8 style guide, but compliance to the Google Python style guide will be analyzed in the near future.
 
 |                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
@@ -45,15 +45,12 @@ xxx sample text xxx
 Tabs vs. Spaces
 ---------------
 ### Classes, Constants, Variables, Methods & Functions, and Control Statements
-According to PEP8, "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
+According to PEP 8, "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
 
 Line Length
 -----------
-### Classes
-xxx sample text xxx
-
-### Import Statements
-xxx sample text xxx
+### Classes, Constants, Variables, Methods & Functions, Control Statements, and Import Statements
+For this analysis, all lines in a file (code and comments alike) must be 79 characters or fewer to comply with PEP 8. Although PEP 8 further specifies that docstrings or comments should be limited to 72 characters per line, this project allows them to be up to 79 characters.
 
 Blank Lines
 -----------
@@ -66,7 +63,7 @@ xxx sample text xxx
 Imports
 -------
 ### Import Statements
-To be considered compliant with PEP8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
+To be considered compliant with PEP 8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
 
 File Encoding
 -------------
