@@ -67,6 +67,7 @@ Imports
 -------
 ### Import Statements
 To be considered compliant with PEP 8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
+
 PEP 8 Errors: E401, E402
 
 File Encoding
