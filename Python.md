@@ -8,7 +8,7 @@ A general note: This analysis does not endeavor to cover every dark corner of Py
 | Indentation     | [x](#classes-1) | | | [x](#methods--functions-1) | [x](#control-statements) | |
 | Tabs vs. spaces | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | |
 | Line length     | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | |
-| Blank lines     | [x](#classes-4) | | | [x](#methods--functions-3) | | |
+| Blank lines     | [x](#classes-and-methods--functions) | | | [x](#classes-and-methods--functions) | | |
 | Imports         | | | | | | [x](#import-statements-2) | |
 | File encoding   | | | | | | | [x](#files) |
 
@@ -47,23 +47,27 @@ Tabs vs. Spaces
 ### Classes, Constants, Variables, Methods & Functions, and Control Statements
 According to PEP 8, "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
 
+PEP 8 Errors: E101, E223, E224, E242, E273, E274, W191
+
 Line Length
 -----------
 ### Classes, Constants, Variables, Methods & Functions, Control Statements, and Import Statements
 For this analysis, all lines in a file (code and comments alike) must be 79 characters or fewer to comply with PEP 8. Although PEP 8 further specifies that docstrings or comments should be limited to 72 characters per line, this project allows them to be up to 79 characters.
 
+PEP 8 Errors: E501
+
 Blank Lines
 -----------
-### Classes
-xxx sample text xxx
+### Classes and Methods & Functions
+PEP 8 calls for two blank lines separating top-level functions and class definitions. Method definitions within a class should be separating by one blank line. Additional blank lines may be optionally and sparsely included for organizational purposes.
 
-### Methods & Functions
-xxx sample text xxx
+PEP 8 Errors: E301, E302, E303, E304, E305, E306
 
 Imports
 -------
 ### Import Statements
 To be considered compliant with PEP 8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
+PEP 8 Errors: E401, E402
 
 File Encoding
 -------------
