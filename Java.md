@@ -1,10 +1,10 @@
-|                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
+|                 | Classes | Constants | Variables | Methods | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
-| Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods--functions) | | [x](#import-statements)|
-| Indentation     | [x](#classes-1) | | | [x](#methods--functions-1) | [x](#control-statements) | |
-| Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods--functions-2) | [x](#control-statements-1) | |
+| Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | |
+| Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | |
+| Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | |
 | Line length     | [x](#classes-3) | | | | | [x](#import-statements-1) | |
-| Blank lines     | [x](#classes-4) | | | [x](#methods--functions-3) | | |
+| Blank lines     | [x](#classes-4) | | | [x](#methods-3) | | |
 | Imports         | | | | | | [x](#import-statements-2) | |
 | File encoding   | | | | | | | [x](#files) |
 
@@ -12,12 +12,6 @@ Style Elements
 ==============
 Naming
 -------
-The following code elements will be evaluated:
-* Classes
-* Constants
-* Local Variables
-* Methods
-
 Naming will be evaluated on whether it is in accordance with Google style or not. Due to the fact that it is hard to distinguish between actual words in a name programmatically, if a class, local variable, or a method only contain alpha-numeric characters, they will be classified as Google style.
  
 ### Classes, Local Variables, and Methods
