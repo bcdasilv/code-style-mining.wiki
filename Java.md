@@ -22,39 +22,18 @@ Constants have the modifiers `static final`. Google style says to name them with
 
 Indentation
 -----------
-### Classes
-xxx sample text xxx
-
-### Methods & Functions
-xxx sample text xxx
-
-### Control Statements
-xxx sample text xxx
+### Classes, Methods, Control Statements
+Indentation will also be evaluated on whether it is compliant with the Google Style Guide or not. Google says that an indent is 2 spaces, and does not allow for the usage of tab characters.
 
 Tabs vs. Spaces
 ---------------
-### Classes
-xxx sample text xxx
-
-### Constants
-xxx sample text xxx
-
-### Variables
-xxx sample text xxx
-
-### Methods & Functions
-xxx sample text xxx
-
-### Control Statements
-xxx sample text xxx
+### Classes, Methods, Constants, Variables, Control Statements
+Many programmers prefer to use tab characters instead of spaces to be more efficient and reduce file sizes, and some use both. Each line of code that is not an import or a package declaration will be parsed to see whether the file uses spaces for indents, tab characters, or both.
 
 Line Length
 -----------
-### Classes
-xxx sample text xxx
-
-### Import Statements
-xxx sample text xxx
+### Classes, Methods, Constants, Variables, Control Statements
+The Google style guide says that lines of code except for import statements or package declarations must be under 100 characters long. The number of lines that are over 100 characters will be counted and reported.
 
 Blank Lines
 -----------
