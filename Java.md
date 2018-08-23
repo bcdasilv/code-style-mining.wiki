@@ -3,9 +3,9 @@
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | |
 | Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | |
 | Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | |
-| Line length     | [x](#classes-3) | | | | | [x](#import-statements-1) | |
+| Line length     | [x](#classes-3) | | | | | | |
 | Blank lines     | [x](#classes-4) | | | [x](#methods-3) | | |
-| Imports         | | | | | | [x](#import-statements-2) | |
+| Imports         | | | | | | [x](#import-statements) | |
 | File encoding   | | | | | | | [x](#files) |
 
 Style Elements
