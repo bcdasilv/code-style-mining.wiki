@@ -8,7 +8,7 @@ Here is the mapping between coding style elements and source code elements we ha
 | Tabs vs. space | x  |           |               | x         | x         | x               | x              |
 | Line length | x     | x         | x             |           |           |                 |                |
 | Import      |       |           | x             |           |           |                 |                |
-| Naming      | x     | x         | x             | x         | x         | x               |                |
+| Naming      | x     | x         |               | x         | x         | x               |                |
 | File enconding| x   |           |               |           |           |                 |                |
 
 
