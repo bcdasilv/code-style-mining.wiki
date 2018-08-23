@@ -37,18 +37,20 @@ The Google style guide says that lines of code except for import statements or p
 
 Blank Lines
 -----------
-### Classes
-xxx sample text xxx
+In the Google Style Guide, the usage of blank lines is less regulated and left for stylistic choice. Metrics collected for this section will focus on how often extra blank lines are used.
 
-### Methods & Functions
-xxx sample text xxx
+### Classes
+The Google Style Guide says to have one blank line in between class members and methods. It is important to note that the absence of a blank line in between multiple fields is allowed and sometimes even encouraged. Therefore, the program will check for one blank line in between the last of the fields and the first method, and in between the methods.
+
+### Methods
+The Google Style Guide recommends extra blank lines for readability, but there are many ways this could be implemented. Therefore, this program simply checks for extra blank lines after a new control statement is opened.
 
 Imports
 -------
 ### Import Statements
-xxx sample text xxx
+The Google Style Guide does not allow for multiple import statements in one line, using the wildcard (*). Therefore, the program checks for the usage of wildcards.
 
 File Encoding
 -------------
 ### Files
-xxx sample text xxx
+The Google Style Guide says that all source files should be encoded in UTF-8. Therefore, the program check the encoding of the source files to ensure the proper encoding is used.
