@@ -5,7 +5,7 @@ A general note: This analysis does not endeavor to cover every dark corner of Py
 |                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods--functions) | | [x](#import-statements)|
-| Indentation     | [x](#classes-1) | | | [x](#methods--functions-1) | [x](#control-statements) | |
+| Indentation     | [x](#classes-methods--functions-and-control-statements) | | | [x](#classes-methods--functions-and-control-statements) | [x](#classes-methods--functions-and-control-statements) | |
 | Tabs vs. spaces | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | [x](#tabs-vs-spaces) | |
 | Line length     | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | [x](#line-length) | |
 | Blank lines     | [x](#classes-and-methods--functions) | | | [x](#classes-and-methods--functions) | | |
@@ -17,30 +17,26 @@ Style Elements
 Naming
 -------
 ### Classes
-xxx sample text xxx
+Implementation still pending.
 
 ### Constants
-xxx sample text xxx
+Implementation still pending.
 
 ### Variables
-xxx sample text xxx
+Implementation still pending.
 
 ### Methods & Functions
-xxx sample text xxx
+Implementation still pending.
 
 ### Import Statements
-xxx sample text xxx
+Implementation still pending.
 
 Indentation
 -----------
-### Classes
-xxx sample text xxx
+### Classes, Methods & Functions, and Control Statements
+All lines (except comments) are expected to follow either hanging or visual indent rules. 
 
-### Methods & Functions
-xxx sample text xxx
-
-### Control Statements
-xxx sample text xxx
+PEP 8 Errors: E111-E116, E121-E129, E131, E133
 
 Tabs vs. Spaces
 ---------------
@@ -73,4 +69,4 @@ PEP 8 Errors: E401, E402
 File Encoding
 -------------
 ### Files
-xxx sample text xxx
+Implementation still pending.
