@@ -1,6 +1,8 @@
-This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
+This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Each section also lists PEP 8 error codes being checked for that particular analysis. Read more about those error codes and their corresponding error messages in the [Pycodestyle documentation](http://pycodestyle.pycqa.org/en/latest/intro.html#error-codes).
 
 A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is only compared to the PEP 8 style guide, but compliance to the Google Python style guide will be analyzed in the near future.
+
+Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
 
 |                 | Classes | Constants | Variables | Methods & Functions | Control Statements | Import Statements | Files |
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
