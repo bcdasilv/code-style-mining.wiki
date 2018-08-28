@@ -1,12 +1,13 @@
-|                 | Classes | Constants | Variables | Methods | Control Statements | Import Statements | Files |
-| :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: |
-| Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | |
-| Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | |
-| Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | |
-| Line length     | [x](#classes-3) | | | | | | |
-| Blank lines     | [x](#classes-4) | | | [x](#methods-3) | | |
-| Imports         | | | | | | [x](#import-statements) | |
-| File encoding   | | | | | | | [x](#files) |
+|                 | Classes | Constants | Variables | Methods | Control Statements | Import Statements | Files | Package declarations
+| :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: | :---------: |
+| Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | | |[x](#package-declarations) |
+| Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | | |
+| Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | ||
+| Line length     | [x](#classes-3) | | | | | | | |
+| Blank lines     | [x](#classes-4) | | | [x](#methods-3) | | | |
+| Imports         | | | | | | [x](#import-statements) | | |
+| File encoding   | | | | | | | [x](#files) | |
+| Curly Braces    | | | | [x](#methods-4) | [x](#control-statements-2) | | | |
 
 Style Elements
 ==============
