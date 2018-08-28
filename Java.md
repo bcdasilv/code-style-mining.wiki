@@ -3,11 +3,11 @@
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | | |[x](#package-declarations) |
 | Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | | |
 | Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | ||
-| Line length     | [x](#classes-3) | | | | | | | |
-| Blank lines     | [x](#classes-4) | | | [x](#methods-3) | | | |
+| Line length     | [x](#classes-3) | [x](constants-2) | [x](#variables-2)| [x](#methods-3) | [x](#control-statements-2) | | | |
+| Blank lines     | [x](#classes-4) | | | [x](#methods-4) | | | |
 | Imports         | | | | | | [x](#import-statements) | | |
 | File encoding   | | | | | | | [x](#files) | |
-| Curly Braces    | | | | [x](#methods-4) | [x](#control-statements-2) | | | |
+| Curly Braces    | | | | [x](#methods-4) | [x](#control-statements-3) | | | |
 
 Style Elements
 ==============
@@ -17,6 +17,9 @@ Naming will be evaluated on whether it is in accordance with Google style or not
  
 ### Classes, Local Variables, and Methods
 The Google style guide says that classes should be named `UpperCamelCase`, and local variables and methods should be named with `lowerCamelCase`. Due to the restriction mentioned above, class names will be considered compliant if they start with a capital letter and contain only alphanumeric characters. Local variables and methods will be considered compliant if they begin with a lowercase letter and only contain alphanumeric characters.
+
+### Package Declarations
+Google style says that package declarations should be in `lower_snake_case`, as such.
 
 ### Constants
 Constants have the modifiers `static final`. Google style says to name them with `CAPITAL_SNAKE_CASE`. Constants will be considered compliant if they only contain uppercase letters. Because there are instances where a constant name has only one word, the presence of underscores will not be taken into account.
@@ -34,7 +37,7 @@ Many programmers prefer to use tab characters instead of spaces to be more effic
 Line Length
 -----------
 ### Classes, Methods, Constants, Variables, Control Statements
-The Google style guide says that lines of code except for import statements or package declarations must be under 100 characters long. The number of lines that are over 100 characters will be counted and reported.
+The Google style guide says that lines of code must be under 100 characters long. Import statements and package declarations have no length limit. The number of lines that are over 100 characters will be counted and reported.
 
 Blank Lines
 -----------
@@ -55,3 +58,26 @@ File Encoding
 -------------
 ### Files
 The Google Style Guide says that all source files should be encoded in UTF-8. Therefore, the program check the encoding of the source files to ensure the proper encoding is used.
+
+Curly Braces
+------------
+### Methods & Control Statements
+In regards to curly braces, Google style often incorporates a lot of the general K & R (Kernighan & Ritchie) style that is applicable to C. However, there are some attributes exclusive to K & R, which will be identified as "EX_KR_style". Blocks inside of methods are grouped into two styles: "single" and "multiple". Single blocks denote blocks that are created by either a for loop, a while loop, or a do-while loop. They will not have an immediate block afterwards associated with it. Multiple blocks are `try/catch/finally` blocks and `if/else if/else` blocks. These types of blocks typically have one or more following blocks that correspond with the first block. In the case of the `if` block, even if there are no blocks following it, it is still considered a multiple block.
+
+For "single" blocks, that don't have an immediate block after, there are 3 styles: 
+* Exclusive K & R --
+    * when there is one line in the block, and no braces
+* Google --
+    * when there is one line in the block, and braces.
+    * when there are multiple lines in the block, and opening brace is same-line
+ * Allman --
+    * brace always present, on new line.
+  
+For "multiple" blocks, that have an immediate block after:
+ * Exclusive K & R --
+    * when each small block is a one-liner and has no braces
+ * Google --
+    * despite whether each small block is one or more lines, there are always braces
+    * The new block statement will not use a separating line break after the closing brace from previous block
+ * Allman --
+    * Separate lines, braces always.
