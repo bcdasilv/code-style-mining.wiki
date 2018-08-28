@@ -1,3 +1,5 @@
+Java is programmed in one main style: the Google Style. Many programmers tend to adhere to this style loosely, but incorporate elements of other styles. For most of the style elements discussed, this program will check whether it adheres to Google Style or not. In the case of curly braces, there are a few other styles that will be checked for as well. It is important to note that this program works only for runnable Java code.
+
 |                 | Classes | Constants | Variables | Methods | Control Statements | Import Statements | Files | Package declarations
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: | :---------: |
 | Naming          | [x](#classes) | [x](#constants) | [x](#variables) | [x](#methods) | | | |[x](#package-declarations) |
@@ -66,20 +68,20 @@ In regards to curly braces, Google style often incorporates a lot of the general
 
 For "single" blocks, that don't have an immediate block after, there are 3 styles: 
 * Exclusive K & R --
-    * when there is one line in the block, and no braces
+    * When there is one line in the block, and no braces before and after the line.
 * Google --
-    * when there is one line in the block, and braces.
-    * when there are multiple lines in the block, and opening brace is same-line
+    * when there is one line in the block, and braces before and after the line.
+    * when there are multiple lines in the block, and opening brace is same-line, closing brace is on the line after the last statement in the block.
  * Allman --
-    * brace always present, on new line.
+    * No matter how many lines the block is, the opening brace is on a new line by itself, and the closing brace is on the line after the last statement in the block.
   
 For "multiple" blocks, that have an immediate block after:
  * Exclusive K & R --
-    * when each small block is a one-liner and has no braces
+    * When each block is comprised of a single line, and does not use braces.
  * Google --
-    * despite whether each small block is one or more lines, there are always braces
-    * The new block statement will not use a separating line break after the closing brace from previous block
+    * Despite whether each separate block is one or more lines, there are always braces--the opening brace is on the same line as the control statement, and the closing brace will be on the line after the last statement in the block.
+    * A following block statement will not use a separating line break after the closing brace from the previous block.
  * Allman --
-    * Separate lines, braces always.
+    * No matter how many lines the block is, the opening brace is on a new line by itself, and the closing brace is on the line after the last statement in the block.
 
 Any style that does not match these patterns will be considered a "weird" style.
