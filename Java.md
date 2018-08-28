@@ -81,3 +81,5 @@ For "multiple" blocks, that have an immediate block after:
     * The new block statement will not use a separating line break after the closing brace from previous block
  * Allman --
     * Separate lines, braces always.
+
+Any style that does not match these patterns will be considered a "weird" style.
