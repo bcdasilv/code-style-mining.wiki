@@ -1,4 +1,4 @@
-Java is programmed in one main style: the Google Style. Many programmers tend to adhere to this style loosely, but incorporate elements of other styles. For most of the style elements discussed, this program will check whether it adheres to Google Style or not. In the case of curly braces, there are a few other styles that will be checked for as well. It is important to note that this program works only for runnable Java code.
+Java is programmed in one main style: [the Google Style](https://google.github.io/styleguide/javaguide.html). Many programmers tend to adhere to this style loosely, but incorporate elements of other styles. For most of the style elements discussed, this program will check whether it adheres to Google Style or not. In the case of curly braces, there are a few other styles that will be checked for as well. It is important to note that this program works only for runnable Java code.
 
 |                 | Classes | Constants | Variables | Methods | Control Statements | Import Statements | Files | Package declarations
 | :-------------- | :-----: | :---------------: | :-------: | :-------: | :-----------------: | :----------------: | :---: | :---------: |
@@ -6,7 +6,7 @@ Java is programmed in one main style: the Google Style. Many programmers tend to
 | Indentation     | [x](#classes-1) | | | [x](#methods-1) | [x](#control-statements) | | |
 | Tabs vs. spaces | [x](#classes-2) | [x](#constants-1) | [x](#variables-1) | [x](#methods-2) | [x](#control-statements-1) | ||
 | Line length     | [x](#classes-3) | [x](constants-2) | [x](#variables-2)| [x](#methods-3) | [x](#control-statements-2) | | | |
-| Blank lines     | [x](#classes-4) | | | [x](#methods-4) | | | |
+| Blank lines     | [x](#classes-4) | | | | | | |
 | Imports         | | | | | | [x](#import-statements) | | |
 | File encoding   | | | | | | | [x](#files) | |
 | Curly Braces    | | | | [x](#methods-4) | [x](#control-statements-3) | | | |
@@ -21,7 +21,7 @@ Naming will be evaluated on whether it is in accordance with Google style or not
 The Google style guide says that classes should be named `UpperCamelCase`, and local variables and methods should be named with `lowerCamelCase`. Due to the restriction mentioned above, class names will be considered compliant if they start with a capital letter and contain only alphanumeric characters. Local variables and methods will be considered compliant if they begin with a lowercase letter and only contain alphanumeric characters.
 
 ### Package Declarations
-Google style says that package declarations should be in `lower_snake_case`, as such.
+Google style says that package declarations should only contain lowercase letters and consecutive words should beaeen.
 
 ### Constants
 Constants have the modifiers `static final`. Google style says to name them with `CAPITAL_SNAKE_CASE`. Constants will be considered compliant if they only contain uppercase letters. Because there are instances where a constant name has only one word, the presence of underscores will not be taken into account.
@@ -47,9 +47,6 @@ In the Google Style Guide, the usage of blank lines is less regulated and left f
 
 ### Classes
 The Google Style Guide says to have one blank line in between class members and methods. It is important to note that the absence of a blank line in between multiple fields is allowed and sometimes even encouraged. Therefore, the program will check for one blank line in between the last of the fields and the first method, and in between the methods.
-
-### Methods
-The Google Style Guide recommends extra blank lines for readability, but there are many ways this could be implemented. Therefore, this program simply checks for extra blank lines after a new control statement is opened.
 
 Imports
 -------
