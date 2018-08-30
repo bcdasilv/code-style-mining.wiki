@@ -36,14 +36,14 @@ Implementation still pending.
 Indentation
 -----------
 ### Classes, Methods & Functions, and Control Statements
-All lines (except comments) are expected to follow either hanging or visual indent rules. 
+All lines (except comments) are expected to follow either hanging or visual indent rules. Google further specifies that lines should be indented with 4 spaces.
 
 PEP 8 Errors: E111-E116, E121-E129, E131, E133
 
 Tabs vs. Spaces
 ---------------
 ### Classes, Constants, Variables, Methods & Functions, and Control Statements
-According to PEP 8, "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
+The Google style guide prohibits the use of tabs. PEP 8 is slightly more lenient - "Spaces are the preferred indentation method. Tabs should be used solely to remain consistent with code that is already indented with tabs." Because it is difficult to tell when tabs are included for backward compliance or for personal preference, this project considers the inclusion of any tabs non-compliant.
 
 PEP 8 Errors: E101, E223, E224, E242, E273, E274, W191
 
@@ -51,6 +51,8 @@ Line Length
 -----------
 ### Classes, Constants, Variables, Methods & Functions, Control Statements, and Import Statements
 For this analysis, all lines in a file (code and comments alike) must be 79 characters or fewer to comply with PEP 8. Although PEP 8 further specifies that docstrings or comments should be limited to 72 characters per line, this project allows them to be up to 79 characters.
+
+Google allows lines of up to 80 characters, with exceptions allowed for longer lines containing lengthy import statements, constant names, or comments.
 
 PEP 8 Errors: E501
 
