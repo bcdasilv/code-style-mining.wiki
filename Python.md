@@ -64,7 +64,7 @@ PEP 8 Errors: E301, E302, E303, E304, E305, E306
 Imports
 -------
 ### Import Statements
-To be considered compliant with PEP 8, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered.
+For the scope of this project, to be considered compliant with both PEP 8 and Google, imports must be on separate lines, and all imports must be at the top of the file. Import ordering, grouping, type (absolute vs. explicit relative), and wildcards are not considered in this analysis.
 
 PEP 8 Errors: E401, E402
 
