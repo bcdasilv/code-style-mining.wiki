@@ -1,6 +1,6 @@
 This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Each section also lists PEP 8 error codes being checked for that particular analysis. Read more about those error codes and their corresponding error messages in the [Pycodestyle documentation](http://pycodestyle.pycqa.org/en/latest/intro.html#error-codes).
 
-A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is only compared to the [PEP 8 style guide](https://www.python.org/dev/peps/pep-0008/), but compliance to the [Google Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md) will be analyzed in the near future.
+A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is compared to the [PEP 8 style guide](https://www.python.org/dev/peps/pep-0008/) and [Google Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md).
 
 Click on any of the x's in the table to jump to the corresponding section, or simply scroll down.
 
@@ -59,7 +59,7 @@ PEP 8 Errors: E501
 Blank Lines
 -----------
 ### Classes and Methods & Functions
-PEP 8 calls for two blank lines separating top-level functions and class definitions. Method definitions within a class should be separating by one blank line. Additional blank lines may be optionally and sparsely included for organizational purposes.
+Both PEP 8 and Google agree on all of the following recommendations: Use two blank lines separating top-level functions and class definitions. Method definitions within a class should be separating by one blank line. Additional blank lines may be optionally and sparsely included for organizational purposes.
 
 PEP 8 Errors: E301, E302, E303, E304, E305, E306
 
