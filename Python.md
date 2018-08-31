@@ -1,4 +1,4 @@
-This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Each section also lists PEP 8 error codes being checked for that particular analysis. Read more about those error codes and their corresponding error messages in the [Pycodestyle documentation](http://pycodestyle.pycqa.org/en/latest/intro.html#error-codes).
+This table contains the mapping of coding style elements vs. source code elements that this project currently examines for Python projects. Below the table are in-depth explanations about the methods of analysis and the official PEP 8 style guide recommendations for each element. Each section also lists PEP 8 error codes being checked by the Pycodestyle API for that particular analysis. Read more about those error codes and their corresponding error messages in the [Pycodestyle documentation](http://pycodestyle.pycqa.org/en/latest/intro.html#error-codes).
 
 A general note: This analysis does not endeavor to cover every dark corner of Python style; rather, it focuses on main points. The documentation for each specific element will discuss exactly what is considered and what is not. Currently source code is compared to the [PEP 8 style guide](https://www.python.org/dev/peps/pep-0008/) and [Google Python style guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md).
 
@@ -52,7 +52,7 @@ Line Length
 ### Classes, Constants, Variables, Methods & Functions, Control Statements, and Import Statements
 For this analysis, all lines in a file (code and comments alike) must be 79 characters or fewer to comply with PEP 8. Although PEP 8 further specifies that docstrings or comments should be limited to 72 characters per line, this project allows them to be up to 79 characters.
 
-Google allows lines of up to 80 characters, with exceptions allowed for longer lines containing lengthy import statements, constant names, or comments.
+Google allows lines of up to 80 characters, with exceptions allowed for longer lines containing lengthy import statements, constant names, or comments. However, because of limitations with the Pycodestyle API used to run the checks, this analysis is currently not being run. All lines are currently expected to be 79 characters or fewer.
 
 PEP 8 Errors: E501
 
