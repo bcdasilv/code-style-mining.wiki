@@ -9,7 +9,7 @@ Here is the mapping between coding style elements and source code elements we ha
 | Line length | x     | x         | x             | x         | x         | x               | x              |
 | Import      |       |           | x             |           |           |                 |                |
 | Naming      | x     | x         |               | x         | x         | x               |                |
-| File enconding| x   |           |               |           |           |                 |                |
+| File encoding| x   |           |               |           |           |                 |                |
 
 
 ## Elements of Style:
