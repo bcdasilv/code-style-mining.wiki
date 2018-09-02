@@ -91,7 +91,7 @@ JSON Object Representation
       "import": true/false 
       "package": true/false
       "class": {
-          "naming": one of 0, 1, 2 (representing different naming styles)
+          "naming": true/false
           "blank_lines": true/false
           "constants": {
               "naming": true/false  
@@ -100,7 +100,11 @@ JSON Object Representation
              "naming": true/false
           }
           "methods": {
-             "naming": one of 0, 1, 2 (representing different naming styles)
+             "naming": {
+                 "lower_snake_case": # of methods named this way
+                 "google_style": # of methods named this way
+                 "weird_style": # of methods whose names don't follow either style listed above
+             }
              "indents": {
                  "tabs": # of occurrences of tab characters (\t)
                  "spaces": # times spaces were used for indents
@@ -108,7 +112,11 @@ JSON Object Representation
               }
               "line_length": # of lines exceeding the column limit
               "variables": {
-                 "naming": one of 0, 1, 2 (representing different naming styles)
+                 "naming": {
+                    "lower_snake_case": # of variables named this way
+                    "google_style": # of variables named this way
+                    "weird_style": # of variables whose names don't follow either style listed above
+                  }
               }
               "curly_braces": {
                  "google": # of occurrences
