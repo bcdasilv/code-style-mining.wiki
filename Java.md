@@ -82,3 +82,43 @@ For "multiple" blocks, that have an immediate block after:
     * No matter how many lines the block is, the opening brace is on a new line by itself, and the closing brace is on the line after the last statement in the block.
 
 Any style that does not match these patterns will be considered a "weird" style.
+
+JSON Object Representation
+==========================
+```
+{
+   "file": {
+      "import": true/false 
+      "package": true/false
+      "class": {
+          "naming": one of 0, 1, 2 (representing different naming styles)
+          "blank_lines": true/false
+          "constants": {
+              "naming": true/false  
+          }
+          "fields": {
+             "naming": true/false
+          }
+          "methods": {
+             "naming": one of 0, 1, 2 (representing different naming styles)
+             "indents": {
+                 "tabs": # of occurrences of tab characters (\t)
+                 "spaces": # times spaces were used for indents
+                 "avg_indent": the average number of spaces used for an indent. -1 if no spaces were used.
+              }
+              "line_length": # of lines exceeding the column limit
+              "variables": {
+                 "naming": one of 0, 1, 2 (representing different naming styles)
+              }
+              "curly_braces": {
+                 "google": # of occurrences
+                 "allman": # of occurrences
+                 "ex_kr": # of occurrences
+              }
+          }
+
+       }
+
+   }
+}
+```
