@@ -131,9 +131,16 @@ JSON Object Representation
                   }
               }
               "curly_braces": {
-                 "google": # of occurrences
-                 "allman": # of occurrences
-                 "ex_kr": # of occurrences
+                 "single": {
+                    "google": # of occurrences
+                    "allman": # of occurrences
+                    "ex_kr": # of occurrences
+                 }
+                 "multiple": {
+                    "google": # of occurrences
+                    "allman": # of occurrences
+                    "ex_kr": # of occurrences
+                 }
               }
           }
 
