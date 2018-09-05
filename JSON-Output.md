@@ -1,0 +1,1 @@
+All analysis results are outputted as JSON objects. Navigate to a language in the sidebar to see how JSON objects look for those files.
