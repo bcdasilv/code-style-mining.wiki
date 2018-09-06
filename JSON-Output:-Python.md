@@ -29,6 +29,7 @@ Below is the outline of JSON object outputs for Python. Variables in < > charact
         "size": [int],
         "node_id": [string],
         "url": [string],
+        "date_processed": [string], # The date and time this file was analyzed
         "analysis": {
           "naming": null,
           "indentation": {
@@ -98,6 +99,7 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
         "size": 539,
         "node_id": "MDQ6QmxvYjE0NTU2Mjc1NzowYTZmNTQ2ZWMzNGRhMTZlNDljYmQ2YTBmNWVkYTNiYTA2YzZhMTU4",
         "url": "https://api.github.com/repos/rstojnic/lazydata/git/blobs/0a6f546ec34da16e49cbd6a0f5eda3ba06c6a158",
+        "date_processed": "2018-09-06 15:20:18.057546",
         "analysis": {
           "naming": null,
           "indentation": {
@@ -130,7 +132,7 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
             "errors": null
           },
           "file_encoding": null
-        },
+        }
       },
       "./pyfiles/lazydata/master/lazydata/storage/remote.py": {
         "file_name": "remote.py",
@@ -139,6 +141,7 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
         "size": 6904,
         "node_id": "MDQ6QmxvYjE0NTU2Mjc1Nzo0MDU5ODMyYmMyZGNlZGM4MWMzMmY3NWE2ZDEwNzlmODdlMmJmYjRh",
         "url": "https://api.github.com/repos/rstojnic/lazydata/git/blobs/4059832bc2dcedc81c32f75a6d1079f87e2bfb4a",
+        "date_processed": "2018-09-06 15:20:26.443379",
         "analysis": {
           "naming": null,
           "indentation": {
