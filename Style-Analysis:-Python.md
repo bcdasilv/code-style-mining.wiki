@@ -19,7 +19,7 @@ Style Elements
 Naming
 -------
 ### Classes
-Implementation still pending.
+Both the PEP 8 and Google style guides favor the `CapWords` naming convention for classes. Though both guides allow some leeway for special cases, this project strictly requires the `CapWords` style.
 
 ### Constants
 Implementation still pending.
@@ -28,10 +28,12 @@ Implementation still pending.
 Implementation still pending.
 
 ### Methods & Functions
-Implementation still pending.
+Both the PEP 8 and Google style guides favor the `lower_snake_case` naming convention for methods and functions. Though both guides allow some leeway for special cases, this project strictly requires the `lower_snake_case` style.
 
 ### Import Statements
 Implementation still pending.
+
+The style checks for naming are custom-implemented, so there are no PEP 8 errors to report.
 
 Indentation
 -----------
