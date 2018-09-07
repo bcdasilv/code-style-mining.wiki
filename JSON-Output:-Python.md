@@ -31,7 +31,18 @@ Below is the outline of JSON object outputs for Python. Variables in < > charact
         "url": [string],
         "date_processed": [string], # The date and time this file was analyzed
         "analysis": {
-          "naming": null,
+          "naming": {
+            "classes": {
+              "occurrences": [int], # The number of class definitions in this file
+              "pep": [boolean], # True if entire file is compliant to PEP 8. False otherwise
+              "google": [boolean] # True if entire file is compliant to PEP 8. False otherwise
+            },
+            "functions": {
+              "occurrences": [int], # The number of function and method definitions in this file
+              "pep": [boolean],
+              "google": [boolean]
+            }
+          },
           "indentation": {
             "pep": [boolean],
             "google": [boolean],
@@ -99,9 +110,20 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
         "size": 539,
         "node_id": "MDQ6QmxvYjE0NTU2Mjc1NzowYTZmNTQ2ZWMzNGRhMTZlNDljYmQ2YTBmNWVkYTNiYTA2YzZhMTU4",
         "url": "https://api.github.com/repos/rstojnic/lazydata/git/blobs/0a6f546ec34da16e49cbd6a0f5eda3ba06c6a158",
-        "date_processed": "2018-09-06 15:20:18.057546",
+        "date_processed": "2018-09-06 18:35:28.793316",
         "analysis": {
-          "naming": null,
+          "naming": {
+            "classes": {
+              "occurrences": 1,
+              "pep": true,
+              "google": true
+            },
+            "functions": {
+              "occurrences": 1,
+              "pep": true,
+              "google": true
+            }
+          },
           "indentation": {
             "pep": true,
             "google": true,
@@ -141,9 +163,20 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
         "size": 6904,
         "node_id": "MDQ6QmxvYjE0NTU2Mjc1Nzo0MDU5ODMyYmMyZGNlZGM4MWMzMmY3NWE2ZDEwNzlmODdlMmJmYjRh",
         "url": "https://api.github.com/repos/rstojnic/lazydata/git/blobs/4059832bc2dcedc81c32f75a6d1079f87e2bfb4a",
-        "date_processed": "2018-09-06 15:20:26.443379",
+        "date_processed": "2018-09-06 18:35:33.239445",
         "analysis": {
-          "naming": null,
+          "naming": {
+            "classes": {
+              "occurrences": 3,
+              "pep": true,
+              "google": true
+            },
+            "functions": {
+              "occurrences": 11,
+              "pep": true,
+              "google": true
+            }
+          },
           "indentation": {
             "pep": true,
             "google": true,
