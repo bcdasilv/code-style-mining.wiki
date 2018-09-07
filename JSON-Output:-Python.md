@@ -1,6 +1,10 @@
 # Outline
 
-Below is the outline of JSON object outputs for Python. Variables in < > characters will be replaced by the corresponding data. The expected results type is written in [ ] characters for each value, followed by a # character with any additional comments. See the [example output below](#example) for more information.
+Below is the outline of JSON object outputs for Python. Variables in < > characters will be replaced by the corresponding data. The expected results type is written in [ ] characters for each value, followed by a # character with any additional comments.
+
+The `"pep"` and `"google"` values are booleans indicating whether all occurrences of that style element are compliant to the PEP 8 and Google style guide recommendations, respectively. Due to restrictions of the APIs utilized in this project, all occurrences of that style element must perfectly follow the style guides to be considered compliant. For example, if one class definition is named in `lowercase` instead of `CapWords`, then `"pep"` is `false` for the the class naming section.
+
+See the [example output](#example) for more information.
 
 ```
 {
@@ -35,7 +39,7 @@ Below is the outline of JSON object outputs for Python. Variables in < > charact
             "classes": {
               "occurrences": [int], # The number of class definitions in this file
               "pep": [boolean], # True if entire file is compliant to PEP 8. False otherwise
-              "google": [boolean] # True if entire file is compliant to PEP 8. False otherwise
+              "google": [boolean] # True if entire file is compliant to Google. False otherwise
             },
             "functions": {
               "occurrences": [int], # The number of function and method definitions in this file
