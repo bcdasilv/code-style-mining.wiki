@@ -1,21 +1,22 @@
 # Resources
-A collection of resources consulted and referenced throughout the development of the coding style mining project. Last updated 2018/08/06 by [Kellie Banzon](https://github.com/kelliebanzon).
+A collection of resources consulted and referenced throughout the development of the coding style mining project. Last updated 2018/10/31 by [Bruno C. da Silva].
 
 ==TODO==:
 - Add resources from emails
 - General cleanup & organization
 
 ## General Information & Statistics
-1. [GitHub Octoverse 2017](https://octoverse.github.com/): General usage information about GitHub during 2017
+1. [GitHub Octoverse](https://octoverse.github.com/): General usage information about GitHub in the current year
 2. [GitHut](http://githut.info/): Interactive graphs about languages used on GitHub
 3. [TIOBE Index](https://www.tiobe.com/tiobe-index/): In-depth analysis and history of top languages used worldwide
 
 ## Data Analysis & Visualization
-1. ==TODO==: http://sideeffect.kr/popularconvention. 
+1. ==TODO==: http://sideeffect.kr/popularconvention 
 
 ## Style Guides
 - Java
-  1. [Java Style Guide](https://www.oracle.com/technetwork/java/codeconvtoc-136057.html): Archived official Java style guide from Oracle. Last updated 1999/04/20 and no longer actively maintained.
+  1. [Java Style Guide by Oracle](https://www.oracle.com/technetwork/java/codeconvtoc-136057.html): Archived official Java style guide from Oracle. Last updated 1999/04/20 and no longer actively maintained.
+  2. [Java Style Guide by Google](https://google.github.io/styleguide/javaguide.html): It is very similar to Oracle style guide but actively maintained by Google.
 - Python
   1. [Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/): Official PEP 8 style guide from the Python Software Foundation
 
@@ -26,9 +27,12 @@ Active projects used for testing purposes.
 - Python
   1. [Django](https://github.com/django/django)
   2. [Harry Potter Universe](https://github.com/zotroneneis/harry_potter_universe)
+  3. [TensorFlow](https://github.com/tensorflow/tensorflow)
+  4. [PyTorch](https://github.com/pytorch/pytorch)
+  5. [Home Assistant]https://github.com/home-assistant/home-assistant
 
 ## Parsing
-Our code style mining project is written entirely in Java, but mines projects in both Python and Java. This section is sorted by target languages.
+Our code style mining project is written in Java and Python and mines projects in both languages. This section is sorted by target languages.
 - [Parsing Any Language in Java in 5 Minutes](https://tomassetti.me/parsing-any-language-in-java-in-5-minutes-using-antlr-for-example-python/): Federico Tomassetti's walkthrough, using Python 3 as an example
 - Java
   1. [Parsing in Java](https://tomassetti.me/parsing-in-java/): Gabriele Tomassetti's collection of tools and libraries
