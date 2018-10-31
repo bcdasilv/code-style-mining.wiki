@@ -28,7 +28,7 @@ Active projects used for testing purposes.
   3. [Spring Framework](https://github.com/spring-projects/spring-framework)
   4. [Netty](https://github.com/netty/netty)
   5. [jMonkey Engine](https://github.com/jMonkeyEngine/jmonkeyengine)
-  6  [Terasology](https://github.com/MovingBlocks/Terasology)
+  6. [Terasology](https://github.com/MovingBlocks/Terasology)
   7. [Brigadier](https://github.com/Mojang/brigadier)
 - Python
   1. [Django](https://github.com/django/django)
