@@ -24,6 +24,12 @@ A collection of resources consulted and referenced throughout the development of
 Active projects used for testing purposes.
 - Java
   1. [Spring Boot](https://github.com/spring-projects/spring-boot) 
+  2. [Elastic Search](https://github.com/elastic/elasticsearch)
+  3. [Spring Framework](https://github.com/spring-projects/spring-framework)
+  4. [Netty](https://github.com/netty/netty)
+  5. [jMonkey Engine](https://github.com/jMonkeyEngine/jmonkeyengine)
+  6  [Terasology](https://github.com/MovingBlocks/Terasology)
+  7. [Brigadier](https://github.com/Mojang/brigadier)
 - Python
   1. [Django](https://github.com/django/django)
   2. [Harry Potter Universe](https://github.com/zotroneneis/harry_potter_universe)
