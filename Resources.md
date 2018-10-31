@@ -29,7 +29,7 @@ Active projects used for testing purposes.
   2. [Harry Potter Universe](https://github.com/zotroneneis/harry_potter_universe)
   3. [TensorFlow](https://github.com/tensorflow/tensorflow)
   4. [PyTorch](https://github.com/pytorch/pytorch)
-  5. [Home Assistant]https://github.com/home-assistant/home-assistant
+  5. [Home Assistant](https://github.com/home-assistant/home-assistant)
 
 ## Parsing
 Our code style mining project is written in Java and Python and mines projects in both languages. This section is sorted by target languages.
