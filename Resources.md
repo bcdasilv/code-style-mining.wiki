@@ -57,5 +57,9 @@ Our code style mining project is written in Java and Python and mines projects i
 3. [JGit](http://www.eclipse.org/jgit/): The Eclipse Java library for Git version control
 4. [Pydriller](https://github.com/ishepard/pydriller): Python framework to analyze Git repositories
 
+## Javascript Libraries for Data Visualization
+1. [D3.js (http://d3js.org/)]
+2. [Plotly.js (https://plot.ly/javascript/)]
+
 ## Tutorials
 1. [Open Science MOOC](https://github.com/OpenScienceMOOC/Module-5-Open-Research-Software-and-Open-Source/tree/master/content_development): Introduction to GitHub repositories
