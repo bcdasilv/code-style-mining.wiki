@@ -34,7 +34,9 @@ Considering all the java/python files from all projects analyzed in the same buc
 
 ### Indentation - Per Project
 — Java: Oracle/Google Style (Multiple of 2 spaces) vs. (Multiple of 1 space)
+
 — Python: PEP/Google Style (Multiple of 4 spaces) vs. (Multiple of 1)
+
 * Pie chart
 
 ### Indentation - Entire Language Dataset
@@ -43,11 +45,14 @@ Considering all the java/python files from all projects analyzed in the same buc
 
 ### Tabs vs. Spaces - Per Project
 * Pie chart (# of lines indented with tabs vs. # of lines indented with spaces)
+
 — Tabs vs. Spaces - General (# of lines indented with tabs vs. # of lines indented with spaces considering all lines of code from the project in the same bucket)
+
 — Tabs vs. Spaces - per Project File (# of lines indented with tabs vs. # of lines indented with spaces)
     
 ### Tabs vs. Spaces - Entire Language Dataset
 * Pie chart (# of lines indented with tabs vs. # of lines indented with spaces)
+
 Considering all the java/python files from all projects analyzed in the same bucket (separate charts and pages by language). 
 
 ### Line Length - Per Project
