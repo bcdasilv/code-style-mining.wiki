@@ -56,8 +56,14 @@ Considering all the java/python files from all projects analyzed in the same buc
 Considering all the java/python files from all projects analyzed in the same bucket (separate charts and pages by language). 
 
 ### Line Length - Per Project
+Pie chart or Bar chart (#files <= 79/80 columns vs. #files > 79/80 columns)
+Considering all the project files together.
+Then, allow filtering by file and showing the line length analysis for the file.
 
 ### Line Length - Entire Language Dataset
+Pie chart or Bar chart (#files of all projects <= 79/80 columns vs. #files of all projects > 79/80 columns)
+Considering all the project files together and all the projects in the Java/Python dataset.
+Then, allow filtering by project and showing the line length analysis for the project (see section above).
 
 ### Blank Lines - Per Project
 
