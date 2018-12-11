@@ -12,6 +12,7 @@ A collection of resources consulted and referenced throughout the development of
 
 ## Data Analysis & Visualization
 1. ==TODO==: http://sideeffect.kr/popularconvention 
+2. https://goo.gl/WNRD8X
 
 ## Style Guides
 - Java
