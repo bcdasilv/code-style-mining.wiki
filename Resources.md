@@ -19,7 +19,7 @@ A collection of resources consulted throughout the development of the coding sty
   2. [Java Style Guide by Google](https://google.github.io/styleguide/javaguide.html): It is very similar to Oracle style guide but actively maintained by Google.
 - Python
   1. [Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/): Official PEP 8 style guide from the Python Software Foundation
-  2. [Google Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)
+  2. [Google Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md): Very similar to PEP 8 style guide but actively maintained by Google.
 
 ## GitHub Projects
 A few of the GitHub repositories used for testing purposes.
