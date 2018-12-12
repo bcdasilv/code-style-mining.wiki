@@ -42,7 +42,7 @@ Each file is saved with the key "<owner name>/<repo name>"
     }
     "<file path>": { // Note: the file extension has been stripped from the path due to MongoDB key rules
       "file_name": (string),
-      "file_path": (string), // The local file path used to clone and analyze the file
+      "file_path": (string),
       "sha": (string),
       "size": (int),
       "node_id": (string),
@@ -137,7 +137,7 @@ Here is an example JSON output for two files in [rstojnic's lazydata repository]
       },
       "master/lazydata/storage/remote": {
         "file_name": "lazydata/storage/remote.py",
-        "file_path": "./pyfiles/lazydata/master/lazydata/storage/remote.py",
+        "file_path": "lazydata/master/lazydata/storage/remote.py",
         "sha": "e1caf54e763aabccee7927263e92b5799fb875fc",
         "size": 9255,
         "node_id": "MDQ6QmxvYjE0NTU2Mjc1NzplMWNhZjU0ZTc2M2FhYmNjZWU3OTI3MjYzZTkyYjU3OTlmYjg3NWZj",
