@@ -1,9 +1,5 @@
 # Resources
-A collection of resources consulted and referenced throughout the development of the coding style mining project. Last updated 2018/10/31 by [Bruno C. da Silva].
-
-==TODO==:
-- Add resources from emails
-- General cleanup & organization
+A collection of resources consulted throughout the development of the coding style mining project.
 
 ## General Information & Statistics
 1. [GitHub Octoverse](https://octoverse.github.com/): General usage information about GitHub in the current year
@@ -11,8 +7,12 @@ A collection of resources consulted and referenced throughout the development of
 3. [TIOBE Index](https://www.tiobe.com/tiobe-index/): In-depth analysis and history of top languages used worldwide
 
 ## Data Analysis & Visualization
-1. ==TODO==: http://sideeffect.kr/popularconvention 
+1. http://sideeffect.kr/popularconvention 
 2. https://goo.gl/WNRD8X
+3. [Spotify's Chartify API](https://github.com/spotify/chartify)
+4. [Bokeh](http://bokeh.pydata.org/en/latest/)
+5. [D3.js](https://d3js.org): JavaScript library for manipulating documents based on data. Uses HTML, SVG, and CSS
+6. [Plotly.js](https://plot.ly/javascript/): JavaScript library
 
 ## Style Guides
 - Java
@@ -22,7 +22,7 @@ A collection of resources consulted and referenced throughout the development of
   1. [Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/): Official PEP 8 style guide from the Python Software Foundation
 
 ## GitHub Projects
-Active projects used for testing purposes.
+A few of the GitHub repositories used for testing purposes.
 - Java
   1. [Spring Boot](https://github.com/spring-projects/spring-boot) 
   2. [Elastic Search](https://github.com/elastic/elasticsearch)
@@ -57,10 +57,6 @@ Our code style mining project is written in Java and Python and mines projects i
 2. [GitHub API for Java (org.kohsuke.github)](http://github-api.kohsuke.org/): Listed as a third-party library on the [GitHub Developer API v3 site](https://developer.github.com/v3/libraries/).
 3. [JGit](http://www.eclipse.org/jgit/): The Eclipse Java library for Git version control
 4. [Pydriller](https://github.com/ishepard/pydriller): Python framework to analyze Git repositories
-
-## Javascript Libraries for Data Visualization
-1. [D3.js](http://d3js.org/)
-2. [Plotly.js](https://plot.ly/javascript/)
 
 ## Tutorials
 1. [Open Science MOOC](https://github.com/OpenScienceMOOC/Module-5-Open-Research-Software-and-Open-Source/tree/master/content_development): Introduction to GitHub repositories
