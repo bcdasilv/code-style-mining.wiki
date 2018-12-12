@@ -1,4 +1,3 @@
-# Resources
 A collection of resources consulted throughout the development of the coding style mining project.
 
 ## General Information & Statistics
