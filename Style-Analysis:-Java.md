@@ -88,3 +88,4 @@ For "multiple" blocks, that have an immediate block after:
     * No matter how many lines the block is, the opening brace is on a new line by itself, and the closing brace is on the line after the last statement in the block.
 
 Any style that does not match these patterns will be considered a "weird" style.
+For analysis purposes, any curly brace style not matching the "Google" style will be counted as an error.
