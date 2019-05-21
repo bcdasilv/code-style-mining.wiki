@@ -33,6 +33,8 @@ Indentation
 ### Classes, Methods, Control Statements
 Indentation will also be evaluated on whether it is compliant with the Google Style Guide or not. Google says that an indent is 2 spaces, and does not allow for the usage of tab characters.
 
+If indentation does not follow the Google Style Guide, then it will count as an error for the indentation category analysis.
+
 Tabs vs. Spaces
 ---------------
 ### Classes, Methods, Constants, Variables, Control Statements
