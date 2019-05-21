@@ -16,6 +16,8 @@ Style Elements
 Naming
 -------
 Naming will be evaluated on whether it is in accordance with Google style or not. Due to the fact that it is hard to distinguish between actual words in a name programmatically, if a class, local variable, or a method only contain alpha-numeric characters, they will be classified as Google style.
+
+If a variable is not named in the Google style, this will count as an error for the naming category analysis.
  
 ### Classes, Local Variables, and Methods
 The Google style guide says that classes should be named `UpperCamelCase`, and local variables and methods should be named with `lowerCamelCase`. Due to the restriction mentioned above, class names will be considered compliant if they start with a capital letter and contain only alphanumeric characters. Local variables and methods will be considered compliant if they begin with a lowercase letter and only contain alphanumeric characters.
