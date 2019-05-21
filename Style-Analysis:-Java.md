@@ -40,6 +40,8 @@ Tabs vs. Spaces
 ### Classes, Methods, Constants, Variables, Control Statements
 Many programmers prefer to use tab characters instead of spaces to be more efficient and reduce file sizes, and some use both. Each line of code that is not an import or a package declaration will be parsed to see whether the file uses spaces for indents, tab characters, or both.
 
+The Google Style Guide provides no official guidelines regarding the use of tablets vs spaces. The standard recommendation is to have 2 or 4 space width tabs.
+
 Line Length
 -----------
 ### Classes, Methods, Constants, Variables, Control Statements
