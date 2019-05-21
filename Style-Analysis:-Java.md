@@ -45,7 +45,7 @@ The Google Style Guide provides no official guidelines regarding the use of tabl
 Line Length
 -----------
 ### Classes, Methods, Constants, Variables, Control Statements
-The Google style guide says that lines of code must be under 100 characters long. Import statements and package declarations have no length limit. The number of lines that are over 100 characters will be counted and reported.
+The Google style guide says that lines of code must be under 100 characters long. Import statements and package declarations have no length limit. The number of lines that are over 100 characters will be counted and reported as a line length category error.
 
 Blank Lines
 -----------
