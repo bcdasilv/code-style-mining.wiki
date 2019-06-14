@@ -48,7 +48,7 @@ The general flow of data through the software can be divided into three stages. 
 * Both analyzers maintain an in-code connection to our MongoDB cloud instance
 
 **Deployment Diagram**   
-![![](<a href="https://ibb.co/jfPXLjv"><img src="https://i.ibb.co/2h14jp7/patedimg.png" alt="patedimg" border="0" />
+<a href="https://ibb.co/jfPXLjv"><img src="https://i.ibb.co/2h14jp7/patedimg.png" alt="patedimg" border="0" /></a>
 ### Webapp
 **Frontend**:
 * **[React.js](https://reactjs.org/)** (v16.7.0) - _a JavaScript library for building user interfaces_
