@@ -31,22 +31,22 @@ Fetching the Repo:
 * Java analyzes a single branch, typically master
 
 Analyzing the Repo
-Python uses the AST library to analyzed the repo JSON objects
-Java uses a set of custom classes to analyze different repo components
-Curly braces, tabs vs spaces, naming, line length, etc
-Python’s results are stored in dictionary
-AST library already done all the error calculations
-Java results are written to a JSON object
-Only raw data, no calculations done
+* Python uses the AST library to analyzed the repo JSON objects
+* Java uses a set of custom classes to analyze different repo components
+* Curly braces, tabs vs spaces, naming, line length, etc
+* Python’s results are stored in dictionary
+* AST library already done all the error calculations
+* Java results are written to a JSON object
+* Only raw data, no calculations done
 
 Formatting and Saving Analysis Results
-Python saves a python dictionary directly into the Mongo database
-No work needed, dictionary data structure is BSON compatible
-Java: a json object containing style results for each file into the repository
-Summarizes all error violations for each file into one final JSON object
-More computational overhead than python
-Final object with summary + individual analysis results saved
-Both analyzers maintain an in-code connection to our Mongo Cloud database
+* Python saves a python dictionary directly into the Mongo database
+* No work needed, dictionary data structure is BSON compatible
+* Java: a json object containing style results for each file into the repository
+* Summarizes all error violations for each file into one final JSON object
+* More computational overhead than python
+* Final object with summary + individual analysis results saved
+* Both analyzers maintain an in-code connection to our Mongo Cloud database
 
 
 ### Webapp
