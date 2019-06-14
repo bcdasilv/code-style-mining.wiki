@@ -47,8 +47,8 @@ The general flow of data through the software can be divided into three stages. 
 * Final object with summary + individual analysis results saved
 * Both analyzers maintain an in-code connection to our MongoDB cloud instance
 
-**Deployment Diagram**
-![](https://ibb.co/jfPXLjv)
+**Deployment Diagram**   
+![Deployment Diagram](https://ibb.co/jfPXLjv)
 ### Webapp
 **Frontend**:
 * **[React.js](https://reactjs.org/)** (v16.7.0) - _a JavaScript library for building user interfaces_
