@@ -16,7 +16,7 @@ Furthermore, the project will also aim to analyze whether developers’ coding s
 
 
 # Implementation Details
-**Repository Analyzers**   
+**Repository Analyzers**
 For this project we have two separate repository analyzers for Java and Python. While written in different languages, they share a similar internal architecture and accomplish the same result. The list below covers the details of our implementation, software features, and some distinctions between the two analyzers.
 
 **Common Features:**
