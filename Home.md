@@ -106,7 +106,9 @@ https://github.com/tonyc856/code-style-data-vis/blob/master/README.md
 # What we analyzed so far
 
 **How we selected a list of projects**
+
 Repositories that were chosen to be analyzed were open source. For each language, we queried Github’s API for repositories matching a set of keywords. Additionally, we also included the top 500 languages for each repo to be analyzed
 
 **How many projects we analyzed so far and available on the database**
+
 Currently, we have analyzed 1914 repositories for the Python component of the analysis. The Java analysis was lagging behind in development, but has been recently completed this quarter. We have a list of over two thousand repositories (by keyword and by popularity) that we intend to analyze in Java as well. These results will be displayed in a similar manner to the Python analysis results.
