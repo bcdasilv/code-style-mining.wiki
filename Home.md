@@ -76,8 +76,8 @@ The general flow of data through the software can be divided into three stages. 
 
 **Installation Instructions:**   
 Refer to the respective Python and Java repository pages   
-Python: https://github.com/bcdasilv/code-style-mining/tree/python_analysis   
-Java: https://github.com/bcdasilv/code-style-mining/tree/java_analysis   
+* Python: https://github.com/bcdasilv/code-style-mining/tree/python_analysis   
+* Java: https://github.com/bcdasilv/code-style-mining/tree/java_analysis   
 
 **Deployment Diagram**   
 <a href="https://ibb.co/jfPXLjv"><img src="https://i.ibb.co/2h14jp7/patedimg.png" alt="patedimg" border="0" /></a>
