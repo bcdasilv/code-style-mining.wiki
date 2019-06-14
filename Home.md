@@ -42,7 +42,7 @@ The general flow of data through the software can be divided into three stages. 
 * Python saves a python dictionary directly into the Mongo database
 * * No work needed, dictionary data structure is BSON compatible
 * Java: a json object containing style results for each file into the repository
-* * Summarizes all error violations for each file into one final JSON object
+  * Summarizes all error violations for each file into one final JSON object
 * * More computational overhead than python
 * Final object with summary + individual analysis results saved
 * Both analyzers maintain an in-code connection to our MongoDB cloud instance
