@@ -18,8 +18,7 @@ Furthermore, the project will also aim to analyze whether developers’ coding s
 # Implementation Details
 
 ### Architecture
-### Python and Java Analyzers
-Architecture:
+#### Python and Java Analyzers
 The general flow of data through the software can be broken up into three stages.It begins with querying the Github API for data, analyzing this fetched data and outputting it in JSON format, and then finally storing this JSON output in a database where it can be later used for visualization. The Python and Java Analyzers have the Github API and a MongoDB cloud instance as dependencies.
 
 **Fetching the Repo:**
