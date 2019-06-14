@@ -80,7 +80,7 @@ The general flow of data through the software can be divided into three stages. 
 **Frontend**:
 * **[React.js](https://reactjs.org/)** (v16.7.0) - _a JavaScript library for building user interfaces_
 * **[Node.js](https://nodejs.org/)** (v10.13.0) - _JavaScript runtime built on Chrome's V8 JavaScript engine_
-* **[Material UI](https://material-ui.com/)** (version: 3.8.3) - _React components that implement Google's Material Design_
+* **[Material UI](https://material-ui.com/)** (v3.8.3) - _React components that implement Google's Material Design_
 * **[Victory](https://formidable.com/open-source/victory/)** (v31.1.0) - React.js components for modular charting and data visualization
 
 **Backend**:
@@ -92,7 +92,7 @@ The general flow of data through the software can be divided into three stages. 
 **Hosting service**:
 * **[Heroku](https://www.heroku.com/)** - _a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud_
 
-The backend uses Mongoose to connect to the project's mongodb database in order to query and fetch JSON documents that were saved as analysis output from the Java and Python analyzers. In addition, Express creates the API endpoints for outputting JSON data to be consumed by the frontend. The frontend's React web client, in turn, takes the JSON data and presents the code style analysis with charts and other logistics about each analyzed repositories.
+The backend uses Mongoose to connect to the project's mongodb database in order to query and fetch JSON documents that were saved as analysis output from the Java and Python analyzers. In addition, Express creates the REST API endpoints for outputting JSON data to be consumed by the frontend. The frontend's React web client, in turn, takes the JSON data and presents the code style analysis with charts and other logistics about each analyzed repositories.
 
 Development/Build instructions:
 https://github.com/tonyc856/code-style-data-vis/blob/master/README.md
