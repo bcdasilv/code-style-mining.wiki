@@ -46,7 +46,7 @@ Formatting and Saving Analysis Results
 * Summarizes all error violations for each file into one final JSON object
 * More computational overhead than python
 * Final object with summary + individual analysis results saved
-* Both analyzers maintain an in-code connection to our Mongo Cloud database
+* Both analyzers maintain an in-code connection to our MongoDB cloud instance
 
 
 ### Webapp
