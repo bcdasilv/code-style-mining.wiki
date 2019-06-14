@@ -4,7 +4,7 @@ Welcome to the code-style-mining wiki!
 
 **Context:**
 
-Code style is a set of rules or guidelines used when writing the source code for a computer program. It is often claimed that following a particular programming style will help programmers read and understand source code conforming to the style, and help to avoid introducing errors. For programmers, following conventional code styles, from an internal or external guidelines, can helps future development efforts become easier and more maintainable as more programmers work on the project overtime.
+Code style is a set of rules or guidelines used when writing the source code for a computer program. It is often claimed that following a particular programming style will help programmers read and understand source code conforming to the style, and help to avoid introducing errors. For programmers, following conventional code styles, from an internal or external guidelines, can help future development efforts become easier and more maintainable as more programmers work on the project overtime.
 
 **Goal In this project:**
 
@@ -81,6 +81,7 @@ The general flow of data through the software can be divided into three stages. 
 * **[React.js](https://reactjs.org/)** (v16.7.0) - _a JavaScript library for building user interfaces_
 * **[Node.js](https://nodejs.org/)** (v10.13.0) - _JavaScript runtime built on Chrome's V8 JavaScript engine_
 * **[Material UI](https://material-ui.com/)** (version: 3.8.3) - _React components that implement Google's Material Design_
+* **[Victory](https://formidable.com/open-source/victory/)** (v31.1.0) - React.js components for modular charting and data visualization
 
 **Backend**:
 * **[Express.js](https://expressjs.com/)** (v4.16.4) - _Fast, unopinionated, minimalist web framework_
