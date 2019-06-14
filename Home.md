@@ -107,7 +107,7 @@ https://github.com/tonyc856/code-style-data-vis/blob/master/README.md
 
 **How we selected a list of projects**
 
-Repositories that were chosen to be analyzed were open source. For each language, we queried Github’s API for repositories matching a set of keywords. Additionally, we also included the top 500 languages for each repo to be analyzed
+Repositories that were chosen to be analyzed were open source. For each language, we queried Github’s API for repositories matching a set of keywords. Additionally, we also included the top 500 repos based on number of starts to be analyzed.
 
 **How many projects we analyzed so far and available on the database**
 
