@@ -16,6 +16,32 @@ Furthermore, the project will also aim to analyze whether developers’ coding s
 
 
 # Implementation Details
+Repository Analyzers
+For this project we have two separate repository analyzers for Java and Python. While written in different languages, they share a similar internal architecture and accomplish the generally the same result. The list below covers the details of our implementation, software features, and some important distinctions between the two analyzers.
+
+Common Features:
+Individual repos are analyzed for errors
+Errors are summarized and stored in JSON objects
+These JSON objects are saved to a MongoDB cloud instance
+Uses the Github API as an authenticated user to submit get request for repo files
+Repos extracted from a list of keywords and also the top 500 repos in each language
+Semi-autonomous text file system for keeping record of already analyzed repos
+Locally executed
+
+Python:
+Command line based application execution
+Pymongo for making the MongoDB connection
+Uses Python’s native AST library to find error occurrences
+Library takes care of finding error occurrences automatically
+Pipenv dependency installation
+
+Java:
+Maven based setup
+MongoDB for Java database connector
+Manually iterate through repo files during analysis - no AST library like Python
+No formal error guide (PEP in Python).
+Custom defined errors based on Google’s Java Style Guide.
+Errors are summarized into repo summary JSON objects
 
 ## Architecture
 ### Python and Java Analyzers
