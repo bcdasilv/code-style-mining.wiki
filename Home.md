@@ -86,7 +86,7 @@ Refer to the respective Python and Java repository pages
 * **[React.js](https://reactjs.org/)** (v16.7.0) - _a JavaScript library for building user interfaces_
 * **[Node.js](https://nodejs.org/)** (v10.13.0) - _JavaScript runtime built on Chrome's V8 JavaScript engine_
 * **[Material UI](https://material-ui.com/)** (v3.8.3) - _React components that implement Google's Material Design_
-* **[Victory](https://formidable.com/open-source/victory/)** (v31.1.0) - React.js components for modular charting and data visualization
+* **[Victory](https://formidable.com/open-source/victory/)** (v31.1.0) - _React.js components for modular charting and data visualization_
 
 **Backend**:
 * **[Express.js](https://expressjs.com/)** (v4.16.4) - _Fast, unopinionated, minimalist web framework_
