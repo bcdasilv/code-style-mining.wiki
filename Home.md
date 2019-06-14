@@ -23,12 +23,12 @@ Architecture:
 The general flow of data through the software can be broken up into three stages.It begins with querying the Github API for data, analyzing this fetched data and outputting it in JSON format, and then finally storing this JSON output in a database where it can be later used for visualization. The Python and Java Analyzers have the Github API and a MongoDB cloud instance as dependencies.
 
 Fetching the Repo:
-*Use Github API to make GET requests in Python/Java code 
-*Result is returned as a JSON object
-*Name derived from querying Github’s API for a set of keywords
-*Additionally, analyzed top 500 repos in each language
-*Python analyzes multiple branches
-*Java analyzes a single branch, typically master
+* Use Github API to make GET requests in Python/Java code 
+* Result is returned as a JSON object
+* Name derived from querying Github’s API for a set of keywords
+* Additionally, analyzed top 500 repos in each language
+* Python analyzes multiple branches
+* Java analyzes a single branch, typically master
 
 Analyzing the Repo
 Python uses the AST library to analyzed the repo JSON objects
