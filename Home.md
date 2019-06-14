@@ -18,6 +18,36 @@ Furthermore, the project will also aim to analyze whether developers’ coding s
 # Implementation Details
 
 ### Architecture
+### Python and Java Analyzers
+Architecture:
+The general flow of data through the software can be broken up into three stages.It begins with querying the Github API for data, analyzing this fetched data and outputting it in JSON format, and then finally storing this JSON output in a database where it can be later used for visualization. The Python and Java Analyzers have the Github API and a MongoDB cloud instance as dependencies.
+
+Fetching the Repo:
+*Use Github API to make GET requests in Python/Java code 
+*Result is returned as a JSON object
+*Name derived from querying Github’s API for a set of keywords
+*Additionally, analyzed top 500 repos in each language
+*Python analyzes multiple branches
+*Java analyzes a single branch, typically master
+
+Analyzing the Repo
+Python uses the AST library to analyzed the repo JSON objects
+Java uses a set of custom classes to analyze different repo components
+Curly braces, tabs vs spaces, naming, line length, etc
+Python’s results are stored in dictionary
+AST library already done all the error calculations
+Java results are written to a JSON object
+Only raw data, no calculations done
+
+Formatting and Saving Analysis Results
+Python saves a python dictionary directly into the Mongo database
+No work needed, dictionary data structure is BSON compatible
+Java: a json object containing style results for each file into the repository
+Summarizes all error violations for each file into one final JSON object
+More computational overhead than python
+Final object with summary + individual analysis results saved
+Both analyzers maintain an in-code connection to our Mongo Cloud database
+
 
 ### Webapp
 **Frontend**:
