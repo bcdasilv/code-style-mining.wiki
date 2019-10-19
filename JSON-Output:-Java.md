@@ -3,7 +3,7 @@ Below is the outline of JSON object outputs for Java:
 JSON Object Representation
 ==========================
 
-Per repo the JSON structure will look like this:
+Per repo file the JSON structure will look like this:
 ```
 {
    "repoURL": "<git user>/<repo name>/branches/master",
