@@ -64,6 +64,30 @@ File Encoding
 ### Files
 The Google Style Guide says that all source files should be encoded in UTF-8. Therefore, the program check the encoding of the source files to ensure the proper encoding is used.
 
+LOC Metrics
+-----------
+### Lines of Code 
+This module counts several important LOC Metrics: LOCSingleComments (//), LOCMultComments (/**/), LOCTotalComments (LOCSingleComments + LOCMultComments), LOCBlankLines, and LOCSourceCode (After you remove comments from a line, if not a blank line, then it counts as source). If there are any questions, refer to how this example file would be counted:
+```
+/*
+	multline comment
+	//ignored single comment
+*/
+
+String s = 'testing' /* multiline comment right of code */
+/* multiline comment left of code */ String s = 'testing' 
+String /* multiline comment middle of code */ s = 'testing' 
+String s = ' /* ignore multiline comment in string */ testing' 
+
+// Single comment 
+
+String s = 'testing' // single comment next to code
+String s = ' //ignore single comment in string ' 
+
+"A bit of code" /* mixed with */ //everything
+Expected: LOCSourceCode: 8, LOCSingleComments: 2, LOCMultComments: 8, LOCTotalComments: 10, LOCBlankLines: 4, LOCTotalLines: 17
+```
+
 Curly Braces
 ------------
 ### Methods & Control Statements
